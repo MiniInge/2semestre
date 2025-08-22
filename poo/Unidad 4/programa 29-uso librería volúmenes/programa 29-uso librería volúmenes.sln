@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33122.133
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "programa 29-uso librería volúmenes", "programa 29-uso librería volúmenes.\programa 29-uso librería volúmenes.csproj", "{07A5B455-4056-45C0-B0FA-C4F61A6E57AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VOLUMENES", "VOLUMENES\VOLUMENES.csproj", "{70911141-3820-42E3-9DC7-311BC2C4379B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{07A5B455-4056-45C0-B0FA-C4F61A6E57AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07A5B455-4056-45C0-B0FA-C4F61A6E57AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07A5B455-4056-45C0-B0FA-C4F61A6E57AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07A5B455-4056-45C0-B0FA-C4F61A6E57AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70911141-3820-42E3-9DC7-311BC2C4379B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70911141-3820-42E3-9DC7-311BC2C4379B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70911141-3820-42E3-9DC7-311BC2C4379B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70911141-3820-42E3-9DC7-311BC2C4379B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E94F267-6170-4612-BA9E-853EC0473346}
+	EndGlobalSection
+EndGlobal

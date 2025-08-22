@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32901.215
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P_Ejemplo_polimorfismo", "P_Ejemplo_polimorfismo\P_Ejemplo_polimorfismo.csproj", "{066752D1-A1D7-4781-BECB-93264055F99E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{066752D1-A1D7-4781-BECB-93264055F99E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{066752D1-A1D7-4781-BECB-93264055F99E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{066752D1-A1D7-4781-BECB-93264055F99E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{066752D1-A1D7-4781-BECB-93264055F99E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F94E4E97-A394-42EC-B511-1A20051E8F94}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33516.290
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P22 Manejando colas simples estaticas", "P22 Manejando colas simples estaticas\P22 Manejando colas simples estaticas.csproj", "{1BC1F588-6ADF-4AEC-9F10-4A829CF4E67D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P23 Cola simple estatica", "P23 Cola simple estatica\P23 Cola simple estatica.csproj", "{2EDFB106-8788-46F6-A0F7-37453820E44B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P24 Manejando colas dobles", "P24 Manejando colas dobles\P24 Manejando colas dobles.csproj", "{0B319FF8-8968-48AC-8364-DE7A11BBCA30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P25 cola circular", "P25 cola circular\P25 cola circular.csproj", "{9430C90A-CF28-4389-BAB1-7D67D44B4355}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P26 Colas dinámicas Empleados (nombres y sueldos)", "P26 Colas dinámicas Empleados (nombres y sueldos)\P26 Colas dinámicas Empleados (nombres y sueldos).csproj", "{3361C606-44DB-455F-890D-24FACB093A68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1BC1F588-6ADF-4AEC-9F10-4A829CF4E67D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BC1F588-6ADF-4AEC-9F10-4A829CF4E67D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BC1F588-6ADF-4AEC-9F10-4A829CF4E67D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BC1F588-6ADF-4AEC-9F10-4A829CF4E67D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EDFB106-8788-46F6-A0F7-37453820E44B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EDFB106-8788-46F6-A0F7-37453820E44B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EDFB106-8788-46F6-A0F7-37453820E44B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EDFB106-8788-46F6-A0F7-37453820E44B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B319FF8-8968-48AC-8364-DE7A11BBCA30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B319FF8-8968-48AC-8364-DE7A11BBCA30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B319FF8-8968-48AC-8364-DE7A11BBCA30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B319FF8-8968-48AC-8364-DE7A11BBCA30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9430C90A-CF28-4389-BAB1-7D67D44B4355}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9430C90A-CF28-4389-BAB1-7D67D44B4355}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9430C90A-CF28-4389-BAB1-7D67D44B4355}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9430C90A-CF28-4389-BAB1-7D67D44B4355}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3361C606-44DB-455F-890D-24FACB093A68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3361C606-44DB-455F-890D-24FACB093A68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3361C606-44DB-455F-890D-24FACB093A68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3361C606-44DB-455F-890D-24FACB093A68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4104FEDF-11CE-4B01-8BC4-EAB1022F51A3}
+	EndGlobalSection
+EndGlobal

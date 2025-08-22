@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32901.215
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "programa24-redefinición de métodos", "programa24-redefinición de métodos.\programa24-redefinición de métodos.csproj", "{3FD74DD3-E187-43F0-8BBE-85AB7F038DCD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3FD74DD3-E187-43F0-8BBE-85AB7F038DCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FD74DD3-E187-43F0-8BBE-85AB7F038DCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FD74DD3-E187-43F0-8BBE-85AB7F038DCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FD74DD3-E187-43F0-8BBE-85AB7F038DCD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F663641A-9549-44D7-8A85-70D17CADAEB6}
+	EndGlobalSection
+EndGlobal

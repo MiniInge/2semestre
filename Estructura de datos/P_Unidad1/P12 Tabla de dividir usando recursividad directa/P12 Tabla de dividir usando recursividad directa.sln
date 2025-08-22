@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33516.290
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P12 Tabla de dividir usando recursividad directa", "P12 Tabla de dividir usando recursividad directa\P12 Tabla de dividir usando recursividad directa.csproj", "{6D7AC2B2-4034-4E89-961C-6A1DE5FCE691}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P13 Funciones recursivas directas", "P13 Funciones recursivas directas\P13 Funciones recursivas directas.csproj", "{C065FCEF-29E8-493B-9514-EC8176BBB1C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P14. V Edades, PRecursivo directo", "P14. V Edades, PRecursivo directo\P14. V Edades, PRecursivo directo.csproj", "{FEB4A6E9-9081-46B4-86DD-9B87ADE89221}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6D7AC2B2-4034-4E89-961C-6A1DE5FCE691}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D7AC2B2-4034-4E89-961C-6A1DE5FCE691}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D7AC2B2-4034-4E89-961C-6A1DE5FCE691}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D7AC2B2-4034-4E89-961C-6A1DE5FCE691}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C065FCEF-29E8-493B-9514-EC8176BBB1C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C065FCEF-29E8-493B-9514-EC8176BBB1C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C065FCEF-29E8-493B-9514-EC8176BBB1C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C065FCEF-29E8-493B-9514-EC8176BBB1C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEB4A6E9-9081-46B4-86DD-9B87ADE89221}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEB4A6E9-9081-46B4-86DD-9B87ADE89221}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEB4A6E9-9081-46B4-86DD-9B87ADE89221}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEB4A6E9-9081-46B4-86DD-9B87ADE89221}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {07A6430E-144F-4B94-AD6F-607FE6564F36}
+	EndGlobalSection
+EndGlobal

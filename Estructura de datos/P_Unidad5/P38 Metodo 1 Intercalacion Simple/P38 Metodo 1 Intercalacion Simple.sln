@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33516.290
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P38 Metodo 1 Intercalacion Simple", "P38 Metodo 1 Intercalacion Simple\P38 Metodo 1 Intercalacion Simple.csproj", "{917ADA03-5945-4E1B-BCA7-D086D734F9AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P39 Metodo dos intercalacion simple ascendente", "P39 Metodo dos intercalacion simple ascendente\P39 Metodo dos intercalacion simple ascendente.csproj", "{BDABC954-3588-483C-A5DA-A4A2B0FAFAF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P40 Mezcla ascendente", "P40 Mezcla ascendente\P40 Mezcla ascendente.csproj", "{804D1568-849F-4415-89A8-63BBBA665ECD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{917ADA03-5945-4E1B-BCA7-D086D734F9AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{917ADA03-5945-4E1B-BCA7-D086D734F9AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{917ADA03-5945-4E1B-BCA7-D086D734F9AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{917ADA03-5945-4E1B-BCA7-D086D734F9AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDABC954-3588-483C-A5DA-A4A2B0FAFAF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDABC954-3588-483C-A5DA-A4A2B0FAFAF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDABC954-3588-483C-A5DA-A4A2B0FAFAF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDABC954-3588-483C-A5DA-A4A2B0FAFAF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{804D1568-849F-4415-89A8-63BBBA665ECD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{804D1568-849F-4415-89A8-63BBBA665ECD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{804D1568-849F-4415-89A8-63BBBA665ECD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{804D1568-849F-4415-89A8-63BBBA665ECD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A829A4EB-F6B2-4551-BABB-0457FD428B79}
+	EndGlobalSection
+EndGlobal

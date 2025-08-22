@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33122.133
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "programa14-clase coche", "programa14-clase coche.\programa14-clase coche.csproj", "{AAA48956-E0B0-417B-A50A-BDB3F5953C07}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AAA48956-E0B0-417B-A50A-BDB3F5953C07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAA48956-E0B0-417B-A50A-BDB3F5953C07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAA48956-E0B0-417B-A50A-BDB3F5953C07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAA48956-E0B0-417B-A50A-BDB3F5953C07}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E055B4FC-930D-49C1-BE05-BA2F2A0E0435}
+	EndGlobalSection
+EndGlobal

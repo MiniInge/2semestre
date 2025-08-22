@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33516.290
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P6. Conjuntos Colores", "P6. Conjuntos Colores\P6. Conjuntos Colores.csproj", "{D40F95B5-9F0C-45B1-BAA9-BC9C2D31AD26}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D40F95B5-9F0C-45B1-BAA9-BC9C2D31AD26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D40F95B5-9F0C-45B1-BAA9-BC9C2D31AD26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D40F95B5-9F0C-45B1-BAA9-BC9C2D31AD26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D40F95B5-9F0C-45B1-BAA9-BC9C2D31AD26}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5DE334E6-A2DD-467A-BEE3-34B15B2952EF}
+	EndGlobalSection
+EndGlobal

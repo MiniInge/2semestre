@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32901.215
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "programa 26_Polimorfismo por herencia", "programa 26_Polimorfismo por herencia\programa 26_Polimorfismo por herencia.csproj", "{ACAC2AFD-2250-45AF-93E1-99B43388E8AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ACAC2AFD-2250-45AF-93E1-99B43388E8AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACAC2AFD-2250-45AF-93E1-99B43388E8AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACAC2AFD-2250-45AF-93E1-99B43388E8AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACAC2AFD-2250-45AF-93E1-99B43388E8AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5777E825-4CAC-4A2B-8323-39D097A8CD6E}
+	EndGlobalSection
+EndGlobal

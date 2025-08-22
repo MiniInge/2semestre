@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34322.80
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Practica2_U1 Botón en Movimiento", "Practica2_U1 Botón en Movimiento\Practica2_U1 Botón en Movimiento.csproj", "{3113BF9E-52D6-4FA2-A7E3-35311E2887AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3113BF9E-52D6-4FA2-A7E3-35311E2887AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3113BF9E-52D6-4FA2-A7E3-35311E2887AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3113BF9E-52D6-4FA2-A7E3-35311E2887AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3113BF9E-52D6-4FA2-A7E3-35311E2887AE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AC470952-B517-4DDF-A46E-F53BB308EE36}
+	EndGlobalSection
+EndGlobal

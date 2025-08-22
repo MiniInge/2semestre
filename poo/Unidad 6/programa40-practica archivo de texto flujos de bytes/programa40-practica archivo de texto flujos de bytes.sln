@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33122.133
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "programa40-practica archivo de texto flujos de bytes", "programa40-practica archivo de texto flujos de bytes.\programa40-practica archivo de texto flujos de bytes.csproj", "{CC773260-5327-49AC-972B-0F100B74188F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CC773260-5327-49AC-972B-0F100B74188F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC773260-5327-49AC-972B-0F100B74188F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC773260-5327-49AC-972B-0F100B74188F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC773260-5327-49AC-972B-0F100B74188F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {24B8D942-46D5-4190-A7E5-FB6D2A23F06D}
+	EndGlobalSection
+EndGlobal

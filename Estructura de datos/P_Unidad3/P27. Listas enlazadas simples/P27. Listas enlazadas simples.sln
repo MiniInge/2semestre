@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33516.290
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P27. Listas enlazadas simples", "P27. Listas enlazadas simples\P27. Listas enlazadas simples.csproj", "{6A75F90E-7B0F-43DA-8879-201B583CDAF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P28 LES ordenadas ascendentemente", "P28 LES ordenadas ascendentemente\P28 LES ordenadas ascendentemente.csproj", "{9FA8A87A-C312-4233-83A5-3D12F461993B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LES-Por el metodo de clases y objetos", "LES-Por el metodo de clases y objetos\LES-Por el metodo de clases y objetos.csproj", "{3EF199B7-D6A9-427E-9C44-4D72365714DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A75F90E-7B0F-43DA-8879-201B583CDAF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A75F90E-7B0F-43DA-8879-201B583CDAF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A75F90E-7B0F-43DA-8879-201B583CDAF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A75F90E-7B0F-43DA-8879-201B583CDAF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FA8A87A-C312-4233-83A5-3D12F461993B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FA8A87A-C312-4233-83A5-3D12F461993B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FA8A87A-C312-4233-83A5-3D12F461993B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FA8A87A-C312-4233-83A5-3D12F461993B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EF199B7-D6A9-427E-9C44-4D72365714DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EF199B7-D6A9-427E-9C44-4D72365714DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EF199B7-D6A9-427E-9C44-4D72365714DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EF199B7-D6A9-427E-9C44-4D72365714DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6475B4EC-9512-4CD5-991D-55BAC8054C93}
+	EndGlobalSection
+EndGlobal
